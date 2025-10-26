@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: memory-vs-innodb-benchmark
+  datasource:
+    url: jdbc:mysql://localhost:3306/benchmark?useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: s3cret
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 75
+      minimum-idle: 10
+      connection-timeout: 30000
+      idle-timeout: 60000
+      max-lifetime: 1800000
+logging:
+  level:
+    root: INFO
